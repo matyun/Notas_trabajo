@@ -1,0 +1,2 @@
+        CREATE TABLE IF NOT EXISTS `stats_global` (`stat_date` date NOT NULL,`org_name` varchar(100) NOT NULL,`server_name` varchar(100) NOT NULL,`outgoing` int(11) NOT NULL,`bounces` int(11) NOT NULL,`incoming` int(11) NOT NULL,`held` int(11) NOT NULL,PRIMARY KEY (`org_name`,`server_name`,`stat_date`)) ENGINE=InnoDB;
+CREATE INDEX idx_server_date ON stats_global (org_name, server_name, stat_date);
